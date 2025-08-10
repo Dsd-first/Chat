@@ -85,6 +85,7 @@ def internal_error(error):
 if __name__ == '__main__':
     # Check if API key is available
     api_key = os.environ.get("GEMINI_API_KEY")
+
     if not api_key:
         logging.warning("GEMINI_API_KEY not found in environment variables")
         print("Warning: GEMINI_API_KEY not set. Please set it as an environment variable.")
